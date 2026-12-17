@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Membership Plans — PageRent</title>
+  <meta name="description" content="Compare Basic, Standard, and Premium monthly book rental plans with free doorstep delivery, UV sanitization, and flexible swaps." />
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+Malayalam:wght@400;600&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/tokens.css" />
+  <link rel="stylesheet" href="css/base.css" />
+  <link rel="stylesheet" href="css/layout.css" />
+  <link rel="stylesheet" href="css/components.css" />
+  <link rel="stylesheet" href="css/pages.css" />
+
+  <script src="js/config.js" defer></script>
+  <script src="js/i18n.js" defer></script>
+  <script src="js/data.js" defer></script>
+  <script src="js/store.js" defer></script>
+  <script src="js/animations.js" defer></script>
+  <script src="js/app.js" defer></script>
+</head>
+<body data-page="pricing">
+  <div id="site-header"></div>
+
+  <main id="main-content">
+    <section class="section">
+      <div class="container">
+        <div class="section__header">
+          <span class="eyebrow">Memberships</span>
+          <h1>Reading without limits, billed calmly.</h1>
+          <p class="lead">Choose 1, 3, or unlimited books at a time. Pause or switch tiers anytime with zero lock-in.</p>
+        </div>
+
+        <div class="pricing-grid" id="pricing-plans-grid"></div>
+      </div>
+    </section>
+
+    <section class="section section--alt">
+      <div class="container">
+        <div class="section__header">
+          <span class="eyebrow">Side-by-Side</span>
+          <h2>Plan Comparison</h2>
+        </div>
+
+        <div class="table-wrap">
+          <table class="compare-table">
+            <thead>
+              <tr>
+                <th>Benefit</th>
+                <th>Basic (₹399/mo)</th>
+                <th>Standard (₹749/mo)</th>
+                <th>Premium (₹1,299/mo)</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Active books at home</td>
+                <td>1 book</td>
+                <td>3 books</td>
+                <td>Unlimited (up to 6 active)</td>
+              </tr>
+              <tr>
+                <td>Monthly exchanges</td>
+                <td>2 swaps / month</td>
+                <td>Unlimited swaps</td>
+                <td>Unlimited swaps</td>
+              </tr>
+              <tr>
+                <td>Delivery speed</td>
+                <td>Next-day slot</td>
+                <td>Same-day priority</td>
+                <td>Express 4-hour courier</td>
+              </tr>
+              <tr>
+                <td>Collector &amp; Rare editions</td>
+                <td>Standard catalog</td>
+                <td>Early access</td>
+                <td>Full signed &amp; rare vault</td>
+              </tr>
+              <tr>
+                <td>Late fee policy</td>
+                <td>3-day grace, then ₹25/day</td>
+                <td>3-day grace, then ₹25/day</td>
+                <td>Zero late fees ever</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container" style="max-width:900px">
+        <div class="section__header">
+          <span class="eyebrow">Questions</span>
+          <h2>Membership FAQ</h2>
+        </div>
+        <div class="faq-list" id="pricing-faq-list"></div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+</body>
+</html>

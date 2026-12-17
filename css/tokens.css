@@ -1,0 +1,124 @@
+/* ==========================================================================
+   PageRent Design System — Tokens
+   Luxury Digital Library Palette: Pure White, Soft Alabaster, Ink Black, Warm Gold
+   ========================================================================== */
+
+:root {
+  /* Core Palette (Light Mode Default) */
+  --bg-primary: #ffffff;
+  --bg-secondary: #f7f7f5;
+  --bg-elevated: #ffffff;
+  --bg-glass: rgba(255, 255, 255, 0.78);
+  --bg-glass-strong: rgba(255, 255, 255, 0.92);
+
+  --text-primary: #111111;
+  --text-secondary: #4a4a48;
+  --text-muted: #767672;
+  --text-inverse: #ffffff;
+
+  /* Refined Accent (Warm Gold) + Semantic Status (Deep Emerald) */
+  --accent: #c9a227;
+  --accent-hover: #b38e1d;
+  --accent-soft: rgba(201, 162, 39, 0.12);
+  --accent-border: rgba(201, 162, 39, 0.34);
+
+  --emerald: #0f5132;
+  --emerald-soft: rgba(15, 81, 50, 0.1);
+  --amber: #9a6700;
+  --amber-soft: rgba(154, 103, 0, 0.12);
+  --crimson: #9e2a2b;
+  --crimson-soft: rgba(158, 42, 43, 0.1);
+
+  /* Borders & Hairlines */
+  --border-subtle: rgba(17, 17, 17, 0.08);
+  --border-medium: rgba(17, 17, 17, 0.14);
+  --border-strong: rgba(17, 17, 17, 0.24);
+
+  /* Layered Luxury Shadows */
+  --shadow-xs: 0 1px 2px rgba(17, 17, 17, 0.04);
+  --shadow-sm: 0 4px 14px rgba(17, 17, 17, 0.05), 0 1px 3px rgba(17, 17, 17, 0.04);
+  --shadow-md: 0 12px 32px rgba(17, 17, 17, 0.07), 0 2px 8px rgba(17, 17, 17, 0.04);
+  --shadow-lg: 0 24px 60px rgba(17, 17, 17, 0.1), 0 6px 18px rgba(17, 17, 17, 0.05);
+  --shadow-book: 0 22px 45px -10px rgba(17, 17, 17, 0.22), 0 6px 16px -4px rgba(17, 17, 17, 0.12);
+
+  /* Radii (16-24px system) */
+  --radius-sm: 12px;
+  --radius-md: 16px;
+  --radius-lg: 20px;
+  --radius-xl: 24px;
+  --radius-pill: 9999px;
+
+  /* Typography */
+  --font-serif: "Playfair Display", "Cormorant Garamond", Georgia, "Times New Roman", serif;
+  --font-sans: "Inter", "Noto Sans Malayalam", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+
+  /* Fluid Type Scale */
+  --text-xs: clamp(0.75rem, 0.72rem + 0.15vw, 0.8125rem);
+  --text-sm: clamp(0.875rem, 0.84rem + 0.18vw, 0.9375rem);
+  --text-base: clamp(1rem, 0.96rem + 0.2vw, 1.0625rem);
+  --text-lg: clamp(1.125rem, 1.05rem + 0.35vw, 1.25rem);
+  --text-xl: clamp(1.375rem, 1.2rem + 0.7vw, 1.75rem);
+  --text-2xl: clamp(1.75rem, 1.4rem + 1.4vw, 2.5rem);
+  --text-3xl: clamp(2.25rem, 1.65rem + 2.4vw, 3.6rem);
+  --text-hero: clamp(2.65rem, 1.75rem + 3.8vw, 5rem);
+
+  /* Spacing & Layout */
+  --container-max: 1360px;
+  --gutter: clamp(1rem, 3vw, 2.5rem);
+  --section-py: clamp(4rem, 8vw, 7.5rem);
+  --nav-height: 76px;
+  --mobile-bar-height: 68px;
+
+  /* Motion Curves */
+  --ease-editorial: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-spring: cubic-bezier(0.34, 1.56, 0.64, 1);
+  --duration-fast: 200ms;
+  --duration-base: 380ms;
+  --duration-slow: 700ms;
+
+  /* Z-index layers */
+  --z-base: 1;
+  --z-elevated: 20;
+  --z-nav: 100;
+  --z-mobile-bar: 110;
+  --z-modal: 300;
+  --z-toast: 400;
+  --z-preloader: 500;
+  --z-cursor: 600;
+}
+
+/* Optional Dark Mode Theme */
+[data-theme="dark"] {
+  --bg-primary: #0d0d0c;
+  --bg-secondary: #151513;
+  --bg-elevated: #1b1b18;
+  --bg-glass: rgba(18, 18, 16, 0.8);
+  --bg-glass-strong: rgba(22, 22, 20, 0.94);
+
+  --text-primary: #f5f5f0;
+  --text-secondary: #c4c4bc;
+  --text-muted: #8b8b84;
+  --text-inverse: #111111;
+
+  --accent: #d8b43b;
+  --accent-hover: #e5c34f;
+  --accent-soft: rgba(216, 180, 59, 0.14);
+  --accent-border: rgba(216, 180, 59, 0.36);
+
+  --emerald: #38a169;
+  --emerald-soft: rgba(56, 161, 105, 0.16);
+  --amber: #e3a008;
+  --amber-soft: rgba(227, 160, 8, 0.16);
+  --crimson: #e05252;
+  --crimson-soft: rgba(224, 82, 82, 0.16);
+
+  --border-subtle: rgba(255, 255, 255, 0.08);
+  --border-medium: rgba(255, 255, 255, 0.14);
+  --border-strong: rgba(255, 255, 255, 0.25);
+
+  --shadow-xs: 0 1px 2px rgba(0, 0, 0, 0.25);
+  --shadow-sm: 0 4px 14px rgba(0, 0, 0, 0.35);
+  --shadow-md: 0 12px 32px rgba(0, 0, 0, 0.45);
+  --shadow-lg: 0 24px 60px rgba(0, 0, 0, 0.55);
+  --shadow-book: 0 22px 45px -10px rgba(0, 0, 0, 0.65);
+}

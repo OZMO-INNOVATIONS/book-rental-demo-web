@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>PageRent — Luxury Physical Book Rentals</title>
+  <meta name="description" content="Rent curated hardcover and paperback books on weekly or monthly plans with UV-sanitized archival delivery and effortless doorstep returns." />
+  <meta property="og:title" content="PageRent — Luxury Digital Library & Physical Book Rentals" />
+  <meta property="og:description" content="Calm, curated physical book rentals delivered in archival linen sleeves. Powered by Ozmo Innovations." />
+  <meta property="og:type" content="website" />
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+Malayalam:wght@400;600&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/tokens.css" />
+  <link rel="stylesheet" href="css/base.css" />
+  <link rel="stylesheet" href="css/layout.css" />
+  <link rel="stylesheet" href="css/components.css" />
+  <link rel="stylesheet" href="css/3d.css" />
+  <link rel="stylesheet" href="css/pages.css" />
+
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js" defer></script>
+
+  <script src="js/config.js" defer></script>
+  <script src="js/i18n.js" defer></script>
+  <script src="js/data.js" defer></script>
+  <script src="js/store.js" defer></script>
+  <script src="js/three-scenes.js" defer></script>
+  <script src="js/animations.js" defer></script>
+  <script src="js/app.js" defer></script>
+</head>
+<body data-page="home">
+  <!-- Preloader with Animated Opening Book -->
+  <div class="preloader" id="preloader" aria-hidden="true">
+    <div class="preloader-book">
+      <div class="preloader-book__left"></div>
+      <div class="preloader-book__base"></div>
+      <div class="preloader-book__cover"></div>
+    </div>
+    <span class="eyebrow">Opening Library</span>
+  </div>
+
+  <div id="site-header"></div>
+
+  <main id="main-content">
+    <!-- 1. 3D Hero Section -->
+    <section class="hero">
+      <div class="container hero__grid">
+        <div class="hero__copy">
+          <span class="eyebrow" data-i18n="hero_eyebrow">Curated Physical Library</span>
+          <h1 class="hero__title">
+            <span data-i18n="hero_title_1">Borrow timeless books,</span><br />
+            <em data-i18n="hero_title_2">savor every page.</em>
+          </h1>
+          <p class="lead" data-i18n="hero_subtitle">
+            Weekly and monthly physical book rentals wrapped in archival linen sleeves. Choose a hardcover, read at your own rhythm, and schedule effortless doorstep pickup.
+          </p>
+          <div class="hero__actions">
+            <a href="browse.html" class="btn btn--primary btn--magnetic" data-i18n="hero_cta_primary">Start Reading</a>
+            <a href="pricing.html" class="btn btn--ghost" data-i18n="hero_cta_secondary">Explore Plans</a>
+          </div>
+          <div class="hero__stats">
+            <div>
+              <div class="hero__stat-num" data-counter="3600" data-suffix="+">3,600+</div>
+              <div class="hero__stat-label" data-i18n="stat_titles">Curated Titles</div>
+            </div>
+            <div>
+              <div class="hero__stat-num" data-counter="14800" data-suffix="+">14,800+</div>
+              <div class="hero__stat-label" data-i18n="stat_members">Active Readers</div>
+            </div>
+            <div>
+              <div class="hero__stat-num" data-counter="100" data-suffix="%">100%</div>
+              <div class="hero__stat-label" data-i18n="stat_sanitized">UV-Sanitized</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero__stage three-stage" id="hero-three-stage" aria-label="Interactive 3D Hardcover Book Showcase">
+          <div class="three-fallback" id="hero-book-fallback"></div>
+          <div class="hero__stage-caption">
+            <span style="width:7px;height:7px;border-radius:50%;background:var(--accent)"></span>
+            <span data-i18n="hero_caption">Scroll naturally to open edition</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. Trust Badges -->
+    <section class="section" style="padding-top:0">
+      <div class="container">
+        <div class="trust-bar" data-reveal>
+          <div class="trust-item">
+            <div class="trust-item__icon" aria-hidden="true">✦</div>
+            <div>
+              <strong style="display:block;font-size:var(--text-sm)">UV-C Sanitized</strong>
+              <span style="font-size:var(--text-xs);color:var(--text-muted)">6-point archival inspection</span>
+            </div>
+          </div>
+          <div class="trust-item">
+            <div class="trust-item__icon" aria-hidden="true">◷</div>
+            <div>
+              <strong style="display:block;font-size:var(--text-sm)">Same-Day Delivery</strong>
+              <span style="font-size:var(--text-xs);color:var(--text-muted)">Morning &amp; evening slots</span>
+            </div>
+          </div>
+          <div class="trust-item">
+            <div class="trust-item__icon" aria-hidden="true">↺</div>
+            <div>
+              <strong style="display:block;font-size:var(--text-sm)">1-Tap Return Pickup</strong>
+              <span style="font-size:var(--text-xs);color:var(--text-muted)">Complimentary doorstep courier</span>
+            </div>
+          </div>
+          <div class="trust-item">
+            <div class="trust-item__icon" aria-hidden="true">❖</div>
+            <div>
+              <strong style="display:block;font-size:var(--text-sm)">3-Day Grace Window</strong>
+              <span style="font-size:var(--text-xs);color:var(--text-muted)">Zero stress on final chapters</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Featured 3D Book Carousel -->
+    <section class="section section--alt">
+      <div class="container">
+        <div class="section__header section__header--split">
+          <div>
+            <span class="eyebrow" data-i18n="featured_eyebrow">3D Collection Showcase</span>
+            <h2 data-i18n="featured_title" style="margin-top:0.5rem">Featured Editions</h2>
+            <p class="lead" data-i18n="featured_sub" style="margin-top:0.4rem">Hover to tilt. Click any volume to open its synopsis.</p>
+          </div>
+          <div class="carousel3d__controls">
+            <button type="button" class="icon-btn" id="carousel-prev" aria-label="Scroll carousel left">←</button>
+            <button type="button" class="icon-btn" id="carousel-next" aria-label="Scroll carousel right">→</button>
+            <a href="browse.html" class="btn btn--ghost btn--sm" data-i18n="browse_all">Browse All Books</a>
+          </div>
+        </div>
+
+        <div class="carousel3d">
+          <div class="carousel3d__track" id="featured-carousel-track" tabindex="0" aria-label="Swipeable 3D Book Carousel"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Categories -->
+    <section class="section">
+      <div class="container">
+        <div class="section__header">
+          <span class="eyebrow">Curated Shelves</span>
+          <h2>Browse by Reading Mood</h2>
+        </div>
+        <div class="category-grid" id="categories-grid"></div>
+      </div>
+    </section>
+
+    <!-- 5. Scroll-Driven Floating Bookshelf 3D Scene -->
+    <section class="section section--alt">
+      <div class="container shelf-experience">
+        <div style="display:flex;flex-direction:column;gap:1.1rem" data-reveal>
+          <span class="eyebrow" data-i18n="shelf_eyebrow">Scroll-Driven Library</span>
+          <h2 data-i18n="shelf_title">Glide through a weightless shelf of living stories.</h2>
+          <p class="lead" data-i18n="shelf_sub">
+            Every physical copy is inspected, UV-sanitized, and bound with protective archival care before arriving at your door.
+          </p>
+          <div style="display:flex;gap:0.75rem;flex-wrap:wrap;margin-top:0.5rem">
+            <a href="browse.html" class="btn btn--primary">Explore Full Catalog</a>
+            <a href="about.html" class="btn btn--ghost">Our Archival Craft</a>
+          </div>
+        </div>
+
+        <div class="shelf-stage three-stage" id="shelf-three-stage" aria-label="Scroll-driven Floating 3D Bookshelf">
+          <div class="three-fallback shelf-fallback-grid" id="shelf-fallback-grid"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. How It Works (5 Animated Steps) -->
+    <section class="section">
+      <div class="container">
+        <div class="section__header">
+          <span class="eyebrow" data-i18n="how_eyebrow">Five Calm Rituals</span>
+          <h2 data-i18n="how_title">How PageRent Works</h2>
+        </div>
+        <div class="steps-grid" id="how-steps-grid"></div>
+      </div>
+    </section>
+
+    <!-- 7. Editorial Photography Showcase (Clearly Labeled Placeholder Slots) -->
+    <section class="section section--alt">
+      <div class="container editorial-split">
+        <div class="photo-slot parallax-soft" data-reveal>
+          <img src="assets/images/editorial-corner.svg" alt="Cozy sunlit reading corner with linen chair and hardcover book" loading="lazy" />
+          <span class="photo-slot__tag">Natural Light · Editorial Slot 01</span>
+        </div>
+        <div style="display:flex;flex-direction:column;gap:1.25rem" data-reveal>
+          <span class="eyebrow">Tactile Reading Culture</span>
+          <h2>Own the experience, not the clutter.</h2>
+          <p class="lead">
+            Physical ink on ivory paper lowers digital fatigue and deepens memory. Borrow hardcover monographs, contemporary fiction, and regional classics without crowding your apartment.
+          </p>
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:1rem">
+            <div class="photo-slot" style="aspect-ratio:16/11">
+              <img src="assets/images/editorial-hands.svg" alt="Hands holding a clothbound hardcover book" loading="lazy" />
+            </div>
+            <div class="photo-slot" style="aspect-ratio:16/11">
+              <img src="assets/images/editorial-shelf.svg" alt="Minimalist wooden library shelf in morning sunlight" loading="lazy" />
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. Pricing Plans Preview -->
+    <section class="section">
+      <div class="container">
+        <div class="section__header section__header--split">
+          <div>
+            <span class="eyebrow" data-i18n="pricing_eyebrow">Membership Tiers</span>
+            <h2 data-i18n="pricing_title" style="margin-top:0.5rem">Simple plans for every reading pace</h2>
+          </div>
+          <a href="pricing.html" class="btn btn--ghost btn--sm">Full Plan Comparison →</a>
+        </div>
+        <div class="pricing-grid" id="home-pricing-grid"></div>
+      </div>
+    </section>
+
+    <!-- 9. Testimonials -->
+    <section class="section section--alt">
+      <div class="container">
+        <div class="section__header">
+          <span class="eyebrow" data-i18n="testimonials_eyebrow">Reader Voices</span>
+          <h2 data-i18n="testimonials_title">Loved by quiet mornings &amp; late-night readers</h2>
+        </div>
+        <div class="testimonial-grid" id="testimonials-grid"></div>
+      </div>
+    </section>
+
+    <!-- 10. FAQ Preview -->
+    <section class="section">
+      <div class="container" style="max-width:900px">
+        <div class="section__header section__header--split">
+          <div>
+            <span class="eyebrow" data-i18n="faq_eyebrow">Clarity First</span>
+            <h2 data-i18n="faq_title" style="margin-top:0.5rem">Frequently Asked Questions</h2>
+          </div>
+          <a href="faq.html" class="link-underline">View all questions →</a>
+        </div>
+        <div class="faq-list" id="home-faq-list"></div>
+      </div>
+    </section>
+
+    <!-- 11. Newsletter -->
+    <section class="section" style="padding-top:0">
+      <div class="container">
+        <div class="newsletter-box" data-reveal>
+          <div>
+            <span class="eyebrow" data-i18n="newsletter_eyebrow">The Sunday Folio</span>
+            <h2 data-i18n="newsletter_title" style="margin-top:0.5rem">Receive curated reading lists &amp; new arrivals.</h2>
+          </div>
+          <form class="newsletter-form" id="newsletter-form">
+            <label class="sr-only" for="newsletter-email">Email address</label>
+            <input class="input" id="newsletter-email" type="email" required placeholder="you@domain.com" />
+            <button type="submit" class="btn btn--primary" data-i18n="newsletter_btn">Join the Folio</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+</body>
+</html>

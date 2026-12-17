@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 600" width="420" height="600">
+  <defs>
+    <linearGradient id="cloth-21" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1A2940"/>
+      <stop offset="100%" stop-color="#0d0d0c"/>
+    </linearGradient>
+    <filter id="grain-21">
+      <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="3" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+      <feComponentTransfer><feFuncA type="linear" slope="0.06"/></feComponentTransfer>
+    </filter>
+  </defs>
+  <rect width="420" height="600" fill="url(#cloth-21)"/>
+  <rect width="420" height="600" filter="url(#grain-21)"/>
+  <rect x="24" y="24" width="372" height="552" fill="none" stroke="#E5C158" stroke-width="1" opacity="0.45"/>
+  <rect x="32" y="32" width="356" height="536" fill="none" stroke="#E5C158" stroke-width="0.5" opacity="0.25"/>
+  <rect x="0" y="0" width="18" height="600" fill="#000000" opacity="0.22"/>
+  <text x="210" y="60" text-anchor="middle" font-family="Inter, sans-serif" font-size="10" letter-spacing="4" fill="#E5C158">CURATED EDITION</text>
+  <text x="210" y="96" text-anchor="middle" font-family="Georgia, serif" font-size="23" font-weight="600" fill="#F8F5EE">The</text><text x="210" y="126" text-anchor="middle" font-family="Georgia, serif" font-size="23" font-weight="600" fill="#F8F5EE">Little Prince</text>
+  <path d="M210 145 C255 185 270 240 210 325 C150 240 165 185 210 145 Z" fill="#E5C158" opacity="0.16" stroke="#E5C158" stroke-width="1.5"/><circle cx="210" cy="230" r="18" fill="#E5C158" opacity="0.6"/>
+  <line x1="150" y1="448" x2="270" y2="448" stroke="#E5C158" stroke-width="1" opacity="0.6"/>
+  <text x="210" y="485" text-anchor="middle" font-family="Inter, sans-serif" font-size="13" letter-spacing="1.6" fill="#E8E4DA">ANTOINE DE SAINT-EXUPÉRY</text>
+  <text x="210" y="542" text-anchor="middle" font-family="Georgia, serif" font-size="11" letter-spacing="2.5" fill="#E5C158" opacity="0.85">MARINER BOOKS</text>
+</svg>

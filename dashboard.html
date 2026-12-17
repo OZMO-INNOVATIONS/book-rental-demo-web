@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>My Library Dashboard — PageRent</title>
+  <meta name="description" content="Manage current physical book rentals, live due-date countdowns, return pickups, rental history, and saved wishlists." />
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+Malayalam:wght@400;600&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/tokens.css" />
+  <link rel="stylesheet" href="css/base.css" />
+  <link rel="stylesheet" href="css/layout.css" />
+  <link rel="stylesheet" href="css/components.css" />
+  <link rel="stylesheet" href="css/pages.css" />
+
+  <script src="js/config.js" defer></script>
+  <script src="js/i18n.js" defer></script>
+  <script src="js/data.js" defer></script>
+  <script src="js/store.js" defer></script>
+  <script src="js/animations.js" defer></script>
+  <script src="js/app.js" defer></script>
+</head>
+<body data-page="dashboard">
+  <div id="site-header"></div>
+
+  <main id="main-content" class="section">
+    <div class="container">
+      <div class="section__header section__header--split" style="margin-bottom:2rem">
+        <div>
+          <span class="eyebrow">Personal Reading Room</span>
+          <h1>My Library</h1>
+        </div>
+        <a href="browse.html" class="btn btn--primary btn--sm">Rent Another Book</a>
+      </div>
+      <div id="dashboard-root"></div>
+    </div>
+  </main>
+
+  <div id="site-footer"></div>
+</body>
+</html>

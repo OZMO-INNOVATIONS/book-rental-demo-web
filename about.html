@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>About Us — PageRent</title>
+  <meta name="description" content="Learn how PageRent curates, sanitizes, and circulates physical hardcover editions with sustainable archival care." />
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+Malayalam:wght@400;600&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/tokens.css" />
+  <link rel="stylesheet" href="css/base.css" />
+  <link rel="stylesheet" href="css/layout.css" />
+  <link rel="stylesheet" href="css/components.css" />
+  <link rel="stylesheet" href="css/pages.css" />
+
+  <script src="js/config.js" defer></script>
+  <script src="js/i18n.js" defer></script>
+  <script src="js/data.js" defer></script>
+  <script src="js/store.js" defer></script>
+  <script src="js/animations.js" defer></script>
+  <script src="js/app.js" defer></script>
+</head>
+<body data-page="about">
+  <div id="site-header"></div>
+
+  <main id="main-content">
+    <section class="section">
+      <div class="container editorial-split">
+        <div style="display:flex;flex-direction:column;gap:1.25rem">
+          <span class="eyebrow">Our Philosophy</span>
+          <h1>A quiet luxury library shared by thoughtful readers.</h1>
+          <p class="lead">
+            Founded with a belief that great physical books deserve to be read—not trapped behind glass—PageRent circulates archival hardcovers and curated Malayalam &amp; English editions across homes.
+          </p>
+          <p>
+            Every copy passes through our Kochi studio for UV-C sanitization, corner reinforcement, and hand-steamed linen sleeving before reaching your reading chair.
+          </p>
+          <div style="display:flex;gap:0.75rem;flex-wrap:wrap;margin-top:0.5rem">
+            <a href="browse.html" class="btn btn--primary">Explore Catalog</a>
+            <a href="contact.html" class="btn btn--ghost">Visit Our Studio</a>
+          </div>
+        </div>
+
+        <div class="photo-slot">
+          <img src="assets/images/editorial-shelf.svg" alt="Minimalist sunlit library shelf" />
+          <span class="photo-slot__tag">Archival Studio · Slot 03</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--alt">
+      <div class="container">
+        <div class="dashboard-grid">
+          <div class="card">
+            <span class="badge badge--gold">Sustainability</span>
+            <h3 style="margin:0.85rem 0 0.45rem">18 Readers Per Volume</h3>
+            <p style="font-size:var(--text-sm)">Shared circulation cuts paper footprint by 91% compared to single-read home purchases.</p>
+          </div>
+          <div class="card">
+            <span class="badge badge--available">Archival Care</span>
+            <h3 style="margin:0.85rem 0 0.45rem">Medical UV-C Sanitized</h3>
+            <p style="font-size:var(--text-sm)">Ozone-free UV chambers sanitize covers and page edges between every single loan.</p>
+          </div>
+          <div class="card">
+            <span class="badge badge--gold">Bilingual Heritage</span>
+            <h3 style="margin:0.85rem 0 0.45rem">English &amp; Malayalam</h3>
+            <p style="font-size:var(--text-sm)">Preserving classic regional literature alongside global design and literary fiction.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+</body>
+</html>
